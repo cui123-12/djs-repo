@@ -1,0 +1,9 @@
+Origin: DJS
+Label: 狗头军师
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm
+Components: main
+Description: 狗头军师 · 微信内嵌 AI 军师面板
+Date: Mon, 30 Nov 2026 04:19:06 GMT
