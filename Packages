@@ -1,6 +1,6 @@
 Package: com.djs.wechat
 Name: 狗头军师 for WeChat
-Version: 1.4.0
+Version: 1.4.1
 Architecture: iphoneos-arm64
 Description: 微信内嵌 AI 军师面板：读取当前会话、按人设生成话术、一键插入输入框（rootless / iOS 15+，Dopamine & ElleKit）
 Maintainer: YG
@@ -8,8 +8,8 @@ Author: YG
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
 Installed-Size: 172
-Filename: debs/com.djs.wechat_1.4.0_iphoneos-arm64.deb
-Size: 47092
-MD5sum: 7be0d5dba1b6643dc8d5428ca530af0b
-SHA1: 77bc709927e733082a8d8c90f1aaf670580b4b1a
-SHA256: 850e938e1760aaeea317f199a57550b6c1371138c6eb7a3deb9fd53538ec97b5
+Filename: debs/com.djs.wechat_1.4.1_iphoneos-arm64.deb
+Size: 47812
+MD5sum: a6e959d83caf1bd6b34b07b4be22a5a6
+SHA1: da73b7fc243b8e7e09e0f4578c8ff0d84c0d8476
+SHA256: 7d8137847062c97c849639a29441a221b2f0bf1a1d05708ca05f245b9f89c33e
